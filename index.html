@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgriVision AI | Browser Crop Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.22.0/dist/ort.min.js"></script>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar"><div class="brandmark">AV<span>✳</span></div><div><div class="brand">AGRIVISION <b>AI</b></div><div class="subbrand">COMPUTER VISION / CROP LAB</div></div><div class="status"><i></i><span id="statusText">MODEL NOT LOADED</span></div></header>
+  <section class="hero"><div class="eyebrow">REAL PRETRAINED MODEL · IN-BROWSER INFERENCE</div><h1>See the leaf.<br><span>Understand the signal.</span></h1><p>Analyse a leaf image using a pretrained 38-class crop/disease classifier. The model runs in your browser using ONNX Runtime Web — no Python, NumPy, or paid inference API.</p><div class="chips"><span>REAL ONNX MODEL</span><span>LOCAL BROWSER INFERENCE</span><span>38 CLASSES</span><span>NO PAID API</span></div></section>
+  <div class="notice"><b>Research / education only.</b> This model was trained on controlled PlantVillage-style leaf images. Real farm photos may perform worse. A model score is not a confirmed diagnosis; do not make pesticide or crop-loss decisions from this result alone.</div>
+  <main class="grid">
+    <section class="panel"><div class="panel-label">01 / INPUT IMAGE</div><h2>Inspect a leaf</h2><p class="muted">Choose a clear close-up of one leaf, ideally against a plain background.</p>
+      <label class="drop" id="dropZone" for="imageInput"><span class="upload-icon">↥</span><strong>Choose leaf image</strong><small>JPG · PNG · WEBP</small><input id="imageInput" type="file" accept="image/jpeg,image/png,image/webp"></label>
+      <div id="previewWrap" class="preview-wrap hidden"><img id="preview" alt="Selected leaf preview"><div id="imageMeta" class="muted"></div></div>
+      <button id="analyzeBtn" class="primary" disabled>ANALYZE LEAF IMAGE ↗</button>
+      <div id="progressWrap" class="progress-wrap hidden"><div class="progress-head"><span id="progressLabel">Preparing model…</span><span id="progressPct">0%</span></div><div class="track"><div id="progressBar"></div></div><p class="muted tiny">First load downloads the model (~95 MB). Keep this tab open.</p></div>
+    </section>
+    <section class="panel"><div class="panel-label">02 / MODEL OUTPUT</div><h2>Prediction report</h2><p class="muted">Ranked model outputs, not guaranteed field accuracy.</p>
+      <div id="emptyState" class="empty"><div class="spark">✳</div><h3>Awaiting leaf image</h3><p class="muted">Choose an image, then run the classifier.</p></div>
+      <div id="result" class="hidden"><div class="result-kicker">TOP PREDICTION</div><h3 id="topLabel" class="top-label"></h3><div class="score-row"><span>Model score</span><b id="topScore">—</b></div><div class="track"><div id="topBar"></div></div><div id="caution" class="notice small-notice"></div><h3 class="list-title">Top 5 classes</h3><div id="topList"></div></div>
+      <div id="errorBox" class="error hidden"></div>
+    </section>
+  </main>
+  <section class="bottom-grid"><div class="metric"><span>MODEL SCOPE</span><strong>38 classes</strong><p>14 crop types represented in the dataset.</p></div><div class="metric"><span>PROCESSING</span><strong>In browser</strong><p>The uploaded image is processed in this tab; inference is not sent to a paid API.</p></div><div class="metric"><span>RECOMMENDED NEXT STEP</span><strong>Verify locally</strong><p>Compare symptoms on the whole plant and ask an agricultural expert before treatment.</p></div></section>
+  <footer>AgriVision AI · Crop image lab · Model credit: CropGuard ONNX / Abhi542Dev · <a href="https://huggingface.co/Abhi542Dev/cropguard-models" target="_blank" rel="noreferrer">Model card & licence</a></footer>
+</div>
+<script src="app.js"></script>
+</body></html>
