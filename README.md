@@ -63,4 +63,4 @@ However, controlled-dataset performance does not guarantee equivalent accuracy i
 *Agri VisionAI represents an exploration of how accessible AI technologies can contribute to smarter and more informed agricultural research.*
 
 **Technology meets agriculture. Intelligence meets the field.** 🌱
-AgriVision AI - Deployment update  
+AgriVision AI - Deployment update   
