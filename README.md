@@ -1,66 +1,74 @@
-# 🌱 Agri VisionAI — Browser-Based Crop Disease Intelligence
+# AgriVision AI — Browser Crop Lab
 
-**See the leaf. Understand the signal.**
+**A Computer Vision Project for Preliminary Crop Disease Identification**
 
-Agri VisionAI is a computer vision-based agricultural research project designed to explore how artificial intelligence can support preliminary plant disease identification through leaf image analysis.
+AgriVision AI is a browser-based crop health analysis project that explores how computer vision can assist in identifying plant diseases through leaf images.
 
-The platform uses a pretrained **38-class plant disease classification model** powered by ONNX Runtime Web. It processes uploaded leaf images directly inside the browser, without requiring a Python backend, dedicated GPU, or paid AI API.
+The application uses a pretrained 38-class crop disease classification model and ONNX Runtime Web to perform inference directly in the browser. Users can upload a leaf image and receive a predicted classification without requiring a Python backend or paid API.
 
-## 🔬 Research & Technology
+## Overview
 
-Agri VisionAI combines machine learning, computer vision, and web technologies to create an accessible crop analysis interface.
+Plant diseases can affect crop quality and agricultural productivity. Early identification is an important part of crop health monitoring.
 
-**Core technologies:**
-- HTML5, CSS3 and JavaScript
-- ONNX Runtime Web
-- Pretrained 38-class crop disease classifier
-- Browser-based machine learning inference
-- Image processing and classification
+AgriVision AI explores a simple approach: using an existing machine learning model to analyse visual patterns in leaf images and provide a preliminary classification.
 
-## ⚙️ Key Features
+The project focuses on making this process accessible through a lightweight web interface.
 
-- **38-Class Classification:** Analyses leaf images using a pretrained classification model.
-- **Browser-Based AI:** Runs model inference locally in the browser.
-- **No Paid API:** Does not depend on commercial AI API services.
-- **Confidence Analysis:** Displays model prediction confidence.
-- **Research-Oriented Interface:** Presents classification results in an accessible format.
-- **Privacy-Conscious Processing:** Image inference takes place within the browser.
+## Key Features
 
-## 🧪 Research Scope
+- **Image Upload:** Supports JPG, PNG and WEBP images.
+- **Computer Vision:** Uses a pretrained 38-class plant disease classifier.
+- **Browser-Based Inference:** Runs the model using ONNX Runtime Web.
+- **No Backend Required:** Image inference takes place in the browser.
+- **Prediction Interface:** Displays the model's classification output.
+- **Lightweight Architecture:** Built using standard web technologies.
 
-The current implementation uses a pretrained model trained on a controlled PlantVillage-style dataset.
+## Technology Stack
 
-The project explores the practical application of computer vision in agricultural technology, particularly automated visual classification of plant diseases.
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | Interface and styling |
+| JavaScript | Application logic |
+| ONNX Runtime Web | Model inference |
+| Pretrained ML Model | Leaf classification |
 
-However, controlled-dataset performance does not guarantee equivalent accuracy in real agricultural environments. Lighting, image quality, backgrounds, and real-world crop conditions can influence predictions.
+## Project Structure
 
-**Agri VisionAI is an experimental research prototype, not a certified agricultural diagnostic system.**
+```text
+Agri-Vision/
+│
+├── index.html
+├── style.css
+├── app.js
+└── README.md
+```
 
-## 🎯 Project Objectives
+## Model and Research Limitations
 
-1. Explore practical applications of computer vision in agriculture.
-2. Understand pretrained machine learning models and ONNX inference.
-3. Investigate browser-based AI deployment.
-4. Develop accessible tools for preliminary plant health research.
+AgriVision AI uses a pretrained classifier trained on controlled PlantVillage-style leaf images.
 
-## 🚀 Future Development
+Its predictions should be interpreted with caution:
 
-- Real-world field image validation.
-- Additional crop and disease categories.
-- Improved model evaluation and calibration.
-- Explainable AI visualizations.
-- Agricultural research datasets and comparative analysis.
+- Performance on real-world farm photographs may differ from controlled datasets.
+- Lighting, image quality, backgrounds and leaf conditions can influence predictions.
+- The model does not replace professional agricultural diagnosis.
+- Predictions are intended for research and educational demonstration, not as definitive treatment recommendations.
 
-## 👨‍💻 Project Information
+## Live Demo
 
-**Project:** Agri VisionAI  
-**Domain:** Artificial Intelligence · Computer Vision · Agriculture  
-**Category:** Experimental Research & Software Development  
-**Developer:** Moksh Dhiman
+**AgriVision AI:**  
+https://mokshdhiman96-creator.github.io/Agri-Vision/
+
+## Project Purpose
+
+This project was developed to explore the practical application of computer vision in agriculture, particularly the use of pretrained models and browser-based machine learning.
+
+The objective is to understand how machine learning systems can be integrated into accessible tools for agricultural research and experimentation.
 
 ---
 
-*Agri VisionAI represents an exploration of how accessible AI technologies can contribute to smarter and more informed agricultural research.*
+**AgriVision AI — Browser Crop Lab**  
+*Computer Vision · Agriculture · Machine Learning*
 
-**Technology meets agriculture. Intelligence meets the field.** 🌱
-AgriVision AI - Deployment update   
+Developed by Moksh Dhiman.
